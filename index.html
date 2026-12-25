@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sân chơi dự đoán điểm ảo</title>
+<meta name="claude:search" content="Trang tiếng Việt chơi dự đoán Ngoại hạng Anh bằng điểm ảo, không dùng tiền thật. Người chơi chọn kèo bàn thắng hoặc phạt góc, đặt đơn hoặc xiên, xem tỷ số giả lập chạy từng phút và đổi điểm lấy danh hiệu.">
+<link rel="stylesheet" href="style.css"></head><body><div id="login" style="max-width:320px;margin:15vh auto;padding:16px;display:grid;gap:10px"><h1>36xbet</h1><input id="user" placeholder="Tên đăng nhập" aria-label="Tên đăng nhập" autocomplete="off" style="width:100%"><input id="pass" type="password" placeholder="Mật khẩu" aria-label="Mật khẩu" style="width:100%"><button id="enter" type="button">Đăng nhập</button><button id="reg" type="button">Đăng ký tài khoản mới</button><small>Tài khoản dùng thử: admin / 123456</small><p id="err" role="alert" style="margin:0"></p></div><main hidden>
+<header><h1>36xbet</h1><p><b id="vip"></b> Số dư: <strong id="bal"></strong> điểm</p></header>
+<div class="promo"><strong>Người chơi mới nhận 100 điểm ảo</strong><span>Miễn phí. Điểm không quy ra tiền.</span></div>
+<section class="panel">
+<p id="vipnext"></p>
+<div class="acts"><button id="topup">Nạp 500 điểm ảo</button><button id="auto">Đặt sẵn 9 cửa</button><button id="sim">Giả lập và chấm</button><button id="reset">Chơi lại từ đầu</button></div>
+<div class="row">Quy đổi điểm lấy danh hiệu: <span id="shop"></span></div>
+<small>Điểm ảo nạp miễn phí, không mua được, không đổi ra tiền. Đặt sẵn: 9 cửa dễ thắng, mỗi cửa 10 điểm. Tỷ số giả lập là ngẫu nhiên, không phải kết quả thật. Hệ số bàn thắng chụp ngày 25/12, không cập nhật; hệ số góc và hệ số có dấu * do trang tự ước tính theo mô hình.</small>
+</section>
+<div id="live" aria-live="off"></div>
+<div class="scroll"><table id="board"></table></div>
+<label><input type="checkbox" id="autorun" checked style="width:auto"> Chạy tỷ số giả lập ngay sau khi đặt phiếu</label>
+<h2>Lịch sử phiếu cược</h2><p id="sum"></p><div class="scroll"><table id="hist"></table></div>
+<p id="msg" role="status" style="background:#fff;border-radius:6px;padding:0 8px"></p>
+<div id="slip" hidden><div><h3>Cược đơn</h3><div id="sel"></div><input id="st" type="number" min="1" value="10" aria-label="Điểm cược đơn" inputmode="none"> <button id="go">Đặt đơn</button><p class="win" id="w1"></p></div>
+<div><h3>Cược xiên</h3><div id="par"></div><input id="pst" type="number" min="1" value="10" aria-label="Điểm cược xiên" inputmode="none"> <button id="pgo">Đặt xiên</button><p class="win" id="w2"></p></div></div>
+</main><script src="script.js"></script>
+</body></html>
